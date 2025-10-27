@@ -1,0 +1,399 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+#inscription {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+#presentation img{
+	width : 100%;
+}
+#presentation #ZoneTexte{
+	text-align: justify;
+}
+
+/* Global settings */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation menu */
+#navigation {
+    background-color: #333;
+    color: #fff;
+}
+
+#navigation ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#navigation ul li {
+    position: relative;
+}
+
+#navigation ul li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #333;
+    transition: background-color 0.3s;
+}
+
+#navigation ul li a:hover {
+    background-color: #555;
+}
+
+/* Submenu */
+#navigation ul li ul.sous {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #444;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: 1px solid #ccc;
+    z-index: 1000;
+}
+
+#navigation ul li:hover ul.sous {
+    display: block;
+}
+
+#navigation ul li ul.sous li {
+    width: 200px;
+}
+
+#navigation ul li ul.sous li a {
+    padding: 10px;
+    color: #fff;
+    background-color: #444;
+}
+
+#navigation ul li ul.sous li a:hover {
+    background-color: #555;
+}
+
+/* Sub-submenu */
+#navigation ul li ul.sous li ul.ssm {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #555;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: 1px solid #ccc;
+    z-index: 1000;
+}
+
+#navigation ul li ul.sous li:hover ul.ssm {
+    display: block;
+}
+
+#navigation ul li ul.sous li ul.ssm li a {
+    padding: 10px;
+    color: #fff;
+    background-color: #555;
+}
+
+#navigation ul li ul.sous li ul.ssm li a:hover {
+    background-color: #666;
+}
+#clientsdouteux table{
+	position:absolute;
+    left:50%;
+    transform: translateX(-50%);
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: 100%;
+    font-size: 12px;
+}
+
+#clientsdouteux tr, th{
+    border:1px solid black;
+    background:white;
+}
+#clientsdouteux td{
+    border-left: 1px solid black;
+}
+#clientsdouteux form input{
+	width: 250px;
+	position:relative;
+    left:35%;
+    transform: translateX(-50%);
+}
+#clientsdouteux label{
+    width: 250px;
+	position:relative;
+    left:20%;
+    transform: translateX(-50%);
+}
+#clientsdouteux p{
+    text-align: center;
+    border: 1px solid black;
+}
+#clientsdouteux table tr:nth-child(even) {
+    background-color: lightgrey;
+}
+#ecriturescomptables {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ecriturescomptables table {
+    text-align: center;
+    border-bottom: outset;
+    width: 100%;
+}
+
+#ecriturescomptables input {
+    width: 180px;
+}
+
+#ecriturescomptables th {
+    border-bottom: 1px solid black;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    background: white;
+    font-size: 12px;
+    width: 200px;
+}
+
+#ecriturescomptables table td.totaux {
+    font-weight: bold;
+    width: 226px;
+}
+
+#ecriturescomptables table tr:nth-child(even) {
+    background-color: lightgrey;
+}
+
+#ecriturescomptables table td.bg {
+    background: grey;
+}
+
+#ecriturescomptables table thead {
+    display: table-header-group;
+    width: auto;
+}
+
+#ecriturescomptables table tbody {
+    display: table-row-group;
+    height: 600px;
+    overflow-y: auto;
+    width: auto;
+}
+
+#ecriturescomptables table tbody td {
+    width: 226px;
+    font-size: 12px;
+}
+
+#grandlivre table{
+	position:absolute;
+    left:50%;
+    transform: translateX(-50%);
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: 100%;
+}
+#grandlivre table thead tbody tr{
+    width: 120%;
+}
+#grandlivre table thead tr,th{
+    width: 120%;
+    font-size: 12px;
+    border-bottom: 1px solid black;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    text-align: center;
+}
+#grandlivre table tbody th{
+    text-align: left;
+    background-color:lightgrey;
+    font-size: 12px;
+}
+#grandlivre table tbody td{
+    font-size: 12px;    
+}
+#grandlivre table td.totaux{
+    border-top:double;
+    font-weight: bold;
+}
+#grandlivre table td.solde{
+    border-top: 1px solid black;
+    font-weight: bold;
+    background-color: lightgrey;
+}
+#grandlivre tfoot{
+
+}
+
+
+#balance table{
+    position:absolute;
+    left:50%;
+    transform: translateX(-50%);
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: 120%;
+}
+#balance table thead tr th{
+    text-align: center;
+}
+#balance table tbody tr td{
+    text-align: left;
+    width: auto;
+}
+#balance table tbody tr th.compte{
+    width: 10%;
+}
+#balance table tbody tr th.libelle_plan{
+    width: 50%;
+}
+#balance table tbody tr th.soldedebiteur{
+    width: 20%;
+}
+#balance table tbody tr th.soldecrediteur{
+    width: 20%;
+}
+#balance table tbody tr td.compte{
+    width: 10%;
+    text-align : center;
+}
+#balance table tbody tr td.libelle_plan{
+    width: 50%;
+}
+#balance table tbody tr td.soldedebiteur{
+    width: 20%;
+    text-align : center;
+}
+#balance table tbody tr td.soldecrediteur{
+    width: 20%;
+    text-align : center;
+}
+#balance table tr:nth-child(even) {
+    background-color: lightgrey;
+}
+#balance table tfoot.totaux{
+    font-weight: bold;
+}
+
+#bilan table{
+	position:absolute;
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: auto;
+}
+#bilan tbody{
+    font-size: 12px;
+    text-align: left;
+    padding-left: 10px;
+}
+#bilan tr, th{
+    border:1px solid black;
+    background:white;
+}
+#bilan td{
+    border-left: 1px solid black;
+}
+#bilan td input{
+    width:150px;
+    text-align: right;
+}
+#bilan td, th{
+    width:150px;
+}
+#bilan #title{
+    text-align: left;    
+}
+#bilan #total{
+    font-weight: bold;
+}
+
+#cr table{
+    position:absolute;
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: auto;
+}
+#cr tbody{
+    font-size: 12px;
+    text-align: left;
+    padding-left: 10px;
+}
+#cr tr, th{
+    border:1px solid black;
+    background:white;
+}
+#cr td input{
+    width:150px;
+    text-align: right;
+}
+#cr td, th{
+    width:150px;
+}
+#cr #total{
+    font-weight: bold;
+}
+#cr td{
+    border-left: 1px solid black;
+}
+
+#sig table{
+    position:absolute;
+    text-align: center;
+    border-style: double;
+    border-bottom: outset;
+    width: 80%;
+}
+#sig tbody{
+    font-size: 12px;
+    text-align: left;
+    padding-left: 10px;
+}
+#sig tr, th{
+    border:1px solid black;
+    background:white;
+}
+#sig td input{
+    width:150px;
+    text-align: right;
+}
+#sig td, th{
+    width:150px;
+}
+#sig #total{
+    font-weight: bold;
+}
+#sig td{
+    border-left: 1px solid black;
+}
+
+.clearfix {
+    clear: both;
+}
